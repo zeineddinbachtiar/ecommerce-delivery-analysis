@@ -150,16 +150,16 @@
 ## 6. Dashboard Preview
 
 ### Page 1 — Delivery Overview
-![Delivery Overview](screenshots/page1_delivery_overview.png)
+![Delivery Overview](Screenshots/page1_delivery_overview.png)
 
 ### Page 2 — Delay Deep Dive
-![Delay Deep Dive](screenshots/page2_delay_deep_dive.png)
+![Delay Deep Dive](Screenshots/page2_delay_deep_dive.png)
 
 ### Page 3 — Customer Impact Analysis
-![Customer Impact](screenshots/page3_customer_impact.png)
+![Customer Impact](Screenshots/page3_customer_impact.png)
 
 ### Page 4 — Geographic Analysis
-![Geographic Analysis](screenshots/page4_geographic_analysis.png)
+![Geographic Analysis](Screenshots/page4_geographic_analysis.png)
 
 ---
 
